@@ -61,6 +61,7 @@
 
 ## 📂 Anexos / Evidências
 - Plataforma BI:
-- https://drive.google.com/file/d/1q5ghGex8b9ce_IZFVcVBQmUnWk2XX98M/view?usp=drivesdk
-- https://drive.google.com/file/d/1q0P7S9WeK_vxfNfliDTuFSzIXAqpnsk4/view?usp=drivesdk
+- [Vídeo 1] https://drive.google.com/file/d/1q5ghGex8b9ce_IZFVcVBQmUnWk2XX98M/view?usp=drivesdk
+-[Vídeo 2] https://drive.google.com/file/d/1q0P7S9WeK_vxfNfliDTuFSzIXAqpnsk4/view?usp=drivesdk
+- Relatório Sprint 1: [Google Drive] https://docs.google.com/document/d/160n0g_l6UwmhAeSKn5ib4wMKstx_bscF/edit?usp=drive_link&ouid=108064884148767506181&rtpof=true&sd=true
 
