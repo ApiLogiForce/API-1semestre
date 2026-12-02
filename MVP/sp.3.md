@@ -80,7 +80,7 @@ Escopo reduzido:
 
 - Backlog do Produto: [Google Drive](https://docs.google.com/spreadsheets/d/1QLMl6T_HscUJN2Wr1lgov4h0nxRXbFVA/edit?usp=drivesdk&ouid=108064884148767506181&rtpof=true&sd=true)
    
-- Plataforma BI [Power BI Online](https://app.powerbi.com/view?r=eyJrIjoiY2MyNjZjYjYtNTkwZi00ZjM1LTg4MWUtOThlNWVhOWM0Mzk5IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&embedImagePlaceholder=true)
+- Plataforma BI: [Power BI Online](https://app.powerbi.com/view?r=eyJrIjoiY2MyNjZjYjYtNTkwZi00ZjM1LTg4MWUtOThlNWVhOWM0Mzk5IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&embedImagePlaceholder=true)
 
 - Relatório da Sprint 3: [Google Drive](https://docs.google.com/document/d/13p7eqXf_yijsqut9YGOUW_oKoHL43s-Q/edit?usp=drivesdk&ouid=108064884148767506181&rtpof=true&sd=true)
 
